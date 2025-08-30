@@ -1,0 +1,9 @@
+{
+  "shrutilipi_lines": 23142,
+  "shrutilipi_path": "dogri_raw/dogri_shrutilipi_raw.txt",
+  "bpcc_pairs": 95680,
+  "bpcc_dogri_path": "dogri_raw/dogri_bpcc_raw.txt",
+  "bpcc_eng_path": "dogri_raw/eng_bpcc_raw.txt",
+  "fineweb_lines": 1174,
+  "fineweb_path": "dogri_raw/dogri_fineweb_raw.txt"
+}

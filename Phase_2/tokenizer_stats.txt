@@ -1,0 +1,44 @@
+==============================
+📊 TOKENIZER GENERAL INFO
+==============================
+  - Vocabulary Size: 64,000
+  - Model Type: BPE (as configured during training)
+
+--- Special Token IDs ---
+  - Unknown (<unk>): 0
+  - Beginning of Sentence (<s>): 1
+  - End of Sentence (</s>): 2
+  - Padding (<pad>): 3
+
+==============================
+🧩 VOCABULARY COMPOSITION
+==============================
+  - Single-Character Tokens: 5,499
+  - Multi-Character Subwords: 58,494
+  - Control & User-Defined Symbols: 7
+
+==============================
+📏 TOKEN LENGTH ANALYSIS
+==============================
+  - Average Token Length: 5.64 characters
+  - Longest Token Length: 28 characters
+  - Distribution chart saved to: token_length_distribution.png
+
+==============================
+⚡ PERFORMANCE & COMPRESSION
+==============================
+
+--- Language: English ---
+  - Original (77 chars): 'This demonstrates the tokenizer's performance on a standard English sentence.'
+  - Encoded (14 tokens): ['▁This', '▁demonstrates', '▁the', '▁token', 'izer', "'", 's', '▁performance', '▁on', '▁a', '▁standard', '▁English', '▁sentence', '.']
+  - Compression Ratio: 5.50 (chars per token)
+
+--- Language: Hindi ---
+  - Original (45 chars): 'यह हिंदी टोकनाइज़र के प्रदर्शन का परीक्षण है।'
+  - Encoded (11 tokens): ['▁यह', '▁हिंदी', '▁टोक', 'नाइ', 'ज़र', '▁के', '▁प्रदर्शन', '▁का', '▁परीक्षण', '▁है', '।']
+  - Compression Ratio: 4.09 (chars per token)
+
+--- Language: Dogri ---
+  - Original (32 chars): 'एह् डोगरी टोकनाइजर दा परीक्षण ऐ।'
+  - Encoded (9 tokens): ['▁एह्', '▁डोगरी', '▁टोक', 'नाइ', 'जर', '▁दा', '▁परीक्षण', '▁ऐ', '।']
+  - Compression Ratio: 3.56 (chars per token)

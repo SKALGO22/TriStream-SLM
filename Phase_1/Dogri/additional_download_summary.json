@@ -1,0 +1,12 @@
+{
+  "indiccorpv2_lines": 6098,
+  "indiccorpv2_path": "dogri_additional/dogri_indiccorpv2_raw.txt",
+  "rasa_lines": 21159,
+  "rasa_path": "dogri_additional/dogri_rasa_raw.txt",
+  "indicvoices_lines": 123857,
+  "indicvoices_path": "dogri_additional/dogri_indicvoices_raw.txt",
+  "in22conv_lines": 1499,
+  "in22conv_path": "dogri_additional/dogri_in22conv_raw.txt",
+  "in22gen_lines": 1024,
+  "in22gen_path": "dogri_additional/dogri_in22gen_raw.txt"
+}

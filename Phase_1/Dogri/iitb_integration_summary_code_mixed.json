@@ -1,0 +1,17 @@
+{
+  "version": "code_mixed",
+  "allow_code_mixed": true,
+  "iitb_processing": {
+    "kept": 12739,
+    "dropped": 0,
+    "chars": 1443330,
+    "ws_tokens": 276519,
+    "docs_processed": 887
+  },
+  "total_merged_lines": 185189,
+  "split_stats": {
+    "train": 181485,
+    "val": 1851,
+    "test": 1853
+  }
+}

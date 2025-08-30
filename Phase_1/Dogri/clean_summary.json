@@ -1,0 +1,32 @@
+{
+  "bpcc_clean": {
+    "kept": 99022,
+    "dropped": 2176,
+    "chars": 8506251,
+    "ws_tokens": 1654413
+  },
+  "shrutilipi_clean": {
+    "kept": 23142,
+    "dropped": 0,
+    "chars": 2859100,
+    "ws_tokens": 540160
+  },
+  "fineweb_clean": {
+    "kept": 18051,
+    "dropped": 989,
+    "chars": 1513448,
+    "ws_tokens": 307022
+  },
+  "merged_lines": 140215,
+  "merged_stats": {
+    "lines": 140215,
+    "chars": 12878799,
+    "ws_tokens": 2501595,
+    "char_token_est": 3219699
+  },
+  "split_stats": {
+    "train": 137410,
+    "val": 1402,
+    "test": 1403
+  }
+}
